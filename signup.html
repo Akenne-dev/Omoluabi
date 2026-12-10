@@ -29,6 +29,7 @@
   <script type="module" src="js/auth-pages.js"></script>
 </head>
 <body data-shell="bare">
+<script>if (location.protocol === 'file:') document.write('<p class="notice" style="margin:16px"><strong>Open Omoluabi through a web server or the live site.</strong> Browsers block its scripts when a page is opened directly from a folder, so menus and forms will not work.</p>');</script>
 <noscript><p class="notice" style="margin:16px">Omoluabi needs JavaScript for navigation and interactive features. Please enable it and reload.</p></noscript>
 <main>
 <div class="auth">
@@ -41,16 +42,15 @@
     <p class="notice" id="signed-in" hidden><i class="fa-solid fa-user-check" aria-hidden="true"></i><span></span><a class="linklike" href="dashboard.html">Open dashboard</a></p>
 
     <div><h1>Join Omoluabi</h1><p class="muted">Your people are waiting to meet you.</p></div>
-    <p class="notice"><i class="fa-solid fa-flask" aria-hidden="true"></i><span><strong>Demo mode.</strong> This is not real, secure authentication. Your profile stays in this browser and passwords are never saved. Please do not use a password you use elsewhere.</span></p>
     <form id="signup-form" class="form-grid" novalidate>
       <div class="field full"><label for="name">Full name</label><input class="input" id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error" required maxlength="60"><p class="error" id="name-error"></p></div>
       <div class="field full"><label for="email">Email address</label><input class="input" id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required><p class="error" id="email-error"></p></div>
       <div class="field "><label for="password">Password</label><div class="input-group"><button type="button" class="toggle-pass" aria-controls="password" aria-label="Show password" aria-pressed="false"><i class="fa-solid fa-eye" aria-hidden="true"></i></button><input class="input" id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-error" required></div><p class="error" id="password-error"></p></div>
       <div class="field "><label for="confirm">Confirm password</label><div class="input-group"><button type="button" class="toggle-pass" aria-controls="confirm" aria-label="Show password" aria-pressed="false"><i class="fa-solid fa-eye" aria-hidden="true"></i></button><input class="input" id="confirm" name="confirm" type="password" autocomplete="new-password" aria-describedby="confirm-error" required></div><p class="error" id="confirm-error"></p></div>
-      <div class="field"><label for="country">Country of residence</label><select class="input" id="country" name="country" aria-describedby="country-error" required></select><p class="error" id="country-error"></p></div>
+      <div class="field"><label for="country">Country of residence</label><select class="input" id="country" name="country" aria-describedby="country-error" required><option value="">Select your country</option><option value="Nigeria">Nigeria</option><option value="United Kingdom">United Kingdom</option><option value="United States">United States</option><option value="Canada">Canada</option><option value="Ireland">Ireland</option><option value="Germany">Germany</option><option value="France">France</option><option value="Netherlands">Netherlands</option><option value="Italy">Italy</option><option value="Spain">Spain</option><option value="Sweden">Sweden</option><option value="United Arab Emirates">United Arab Emirates</option><option value="South Africa">South Africa</option><option value="Ghana">Ghana</option><option value="Australia">Australia</option><option value="Other">Other</option></select><p class="error" id="country-error"></p></div>
       <div class="field "><label for="city">City</label><input class="input" id="city" name="city" type="text" autocomplete="address-level2" aria-describedby="city-error" list="city-list" required maxlength="50"><p class="error" id="city-error"></p></div>
       <datalist id="city-list"></datalist>
-      <div class="field full"><label for="profession">Profession <span class="muted">(optional)</span></label><select class="input" id="profession" name="profession"></select></div>
+      <div class="field full"><label for="profession">Profession <span class="muted">(optional)</span></label><select class="input" id="profession" name="profession"><option value="">Prefer not to say</option><option value="Technology">Technology</option><option value="Finance">Finance</option><option value="Healthcare">Healthcare</option><option value="Education">Education</option><option value="Business">Business</option><option value="Creative industries">Creative industries</option><option value="Other">Other</option></select></div>
       <fieldset class="field full" style="border:0"><legend class="legend" style="margin-bottom:8px">Interests <span class="muted">(optional)</span></legend><div class="chips" id="interests"></div></fieldset>
       <div class="full">
         <label class="check"><input type="checkbox" id="terms" name="terms" aria-describedby="terms-error" required><span>I agree to the Terms of Use and Privacy Policy.</span></label>

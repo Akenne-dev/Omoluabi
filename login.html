@@ -29,6 +29,7 @@
   <script type="module" src="js/auth-pages.js"></script>
 </head>
 <body data-shell="bare">
+<script>if (location.protocol === 'file:') document.write('<p class="notice" style="margin:16px"><strong>Open Omoluabi through a web server or the live site.</strong> Browsers block its scripts when a page is opened directly from a folder, so menus and forms will not work.</p>');</script>
 <noscript><p class="notice" style="margin:16px">Omoluabi needs JavaScript for navigation and interactive features. Please enable it and reload.</p></noscript>
 <main>
 <div class="auth">
@@ -41,7 +42,6 @@
     <p class="notice" id="signed-in" hidden><i class="fa-solid fa-user-check" aria-hidden="true"></i><span></span><a class="linklike" href="dashboard.html">Open dashboard</a></p>
 
     <div><h1>Welcome back</h1><p class="muted">Log in to see what your community is up to.</p></div>
-    <p class="notice"><i class="fa-solid fa-flask" aria-hidden="true"></i><span><strong>Demo mode.</strong> This is not real, secure authentication. Your profile stays in this browser and passwords are never saved. Please do not use a password you use elsewhere.</span></p>
     <form id="login-form" class="stack" novalidate>
       <div class="field "><label for="email">Email address</label><input class="input" id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required><p class="error" id="email-error"></p></div>
       <div class="field "><label for="password">Password</label><div class="input-group"><button type="button" class="toggle-pass" aria-controls="password" aria-label="Show password" aria-pressed="false"><i class="fa-solid fa-eye" aria-hidden="true"></i></button><input class="input" id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-error" required></div><p class="error" id="password-error"></p></div>
