@@ -1,4 +1,4 @@
-/* The Omoluabi mark: three people, arms linked in a circle, around a shared gold centre. */
+/* The Omoluabi mark: a person standing within leaves, held inside an oval of community. */
 import { h } from './utils.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -9,20 +9,18 @@ const el = (tag, attrs) => {
 };
 
 export function mark(light = false) {
+  const color = light ? '#FAF9F5' : '#103F32';
   const svg = el('svg', { viewBox: '0 0 48 48', 'aria-hidden': 'true', focusable: 'false' });
-  const ring = light ? '#A8BDA7' : '#176B50';
-  [0, 120, 240].forEach((angle) => {
-    const g = el('g', { transform: `rotate(${angle} 24 24)` });
-    g.append(
-      el('path', { d: 'M12.3 14.2A15.3 15.3 0 0 1 35.7 14.2', fill: 'none', stroke: ring, 'stroke-width': '4.6', 'stroke-linecap': 'round' }),
-      el('circle', { cx: '24', cy: '14.6', r: '4.1', fill: light ? '#FAF9F5' : '#103F32' }),
-    );
-    svg.append(g);
-  });
-  svg.append(el('circle', { cx: '24', cy: '24', r: '3.4', fill: '#C6A66B' }));
+  const line = { fill: 'none', stroke: color, 'stroke-width': '2.6', 'stroke-linecap': 'round' };
+  svg.append(
+    el('ellipse', { cx: '24', cy: '24', rx: '17', ry: '21', ...line }),
+    el('circle', { cx: '24', cy: '12.5', r: '3.6', fill: color }),
+    el('path', { d: 'M24 17.5c-2.8 5-2.8 15 0 23 2.8-8 2.8-18 0-23Z', fill: color }),
+    el('path', { d: 'M21 39C11 34 9 24 12 15c1 9 5 12 9 14M27 39c10-5 12-15 9-24-1 9-5 12-9 14', ...line }),
+  );
   return svg;
 }
 
 export const logo = (light = false) => h('span', { class: `logo${light ? ' logo-light' : ''}` },
   mark(light),
-  h('span', {}, h('b', {}, 'OMOLUABI'), h('small', {}, 'Rooted in character. Connected by community.')));
+  h('span', {}, h('b', {}, 'OMOLUABI'), h('small', {}, 'THE GLOBAL NIGERIAN COMMUNITY')));

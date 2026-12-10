@@ -65,7 +65,7 @@ function mobileToggle(button, set) {
 function publicHeader() {
   const actions = user
     ? [h('a', { class: 'btn btn-primary btn-sm', href: 'dashboard.html' }, 'My dashboard')]
-    : [h('a', { class: 'btn btn-outline btn-sm', href: 'login.html' }, 'Log in'), h('a', { class: 'btn btn-primary btn-sm', href: 'signup.html' }, 'Join the Community')];
+    : [h('a', { class: 'btn btn-quiet btn-sm', href: 'login.html' }, 'Log in'), h('a', { class: 'btn btn-primary btn-sm', href: 'signup.html' }, 'Join the Community')];
   const menuBtn = h('button', { class: 'icon-btn menu-btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'mobile-menu', 'aria-label': 'Open menu' }, icon('fa-bars'));
   const menu = h('nav', { class: 'mobile-menu', id: 'mobile-menu', 'aria-label': 'Mobile' },
     PUBLIC_LINKS.map(([href, text]) => link(href, text)),
@@ -90,21 +90,21 @@ function publicHeader() {
 }
 
 function footer() {
-  const col = (title, items) => h('div', {}, h('h4', {}, title), h('ul', { class: 'foot-list' }, items.map((i) => h('li', {}, i))));
+  const col = (title, items) => h('div', { class: 'foot-col' }, h('h4', {}, title), h('ul', { class: 'foot-list' }, items.map((i) => h('li', {}, i))));
   const a = (href, text) => h('a', { href }, text);
-  const legalBtn = (kind) => h('button', { class: 'linklike', type: 'button', style: 'text-decoration:none;font-weight:400', onclick: () => showLegal(kind) }, LEGAL[kind][0]);
+  const legalBtn = (kind, text) => h('button', { class: 'linklike', type: 'button', onclick: () => showLegal(kind) }, text);
   return h('footer', { class: 'site-footer' }, h('div', { class: 'container' },
     h('div', { class: 'footer-grid' },
-      h('div', {}, logo(true),
-        h('p', { style: 'margin-top:16px;max-width:34ch' }, 'The Global Nigerian Community. A digital home for Nigerians at home and across the diaspora.'),
-        h('div', { class: 'socials' }, [['Instagram', 'fa-instagram'], ['LinkedIn', 'fa-linkedin-in'], ['X', 'fa-x-twitter'], ['YouTube', 'fa-youtube']].map(([name, ic]) =>
-          h('button', { class: 'icon-btn', type: 'button', 'aria-label': `Omoluabi on ${name}`, onclick: () => showSocial(name) }, icon(ic, 'brands'))))),
-      col('Explore', [a('about.html', 'About'), a('explore.html', 'Community'), a('businesses.html', 'Businesses'), a('events.html', 'Events')]),
-      col('Community', [a('community.html', 'Community Board'), a('opportunities.html', 'Opportunities'), a('culture.html', 'Culture & Values'), a('signup.html', 'Join us')]),
-      col('Resources', [a('welcome.html', 'Relocation Guide'), a('about.html#roadmap', 'Roadmap'), a('about.html#contact', 'Contact'), legalBtn('privacy'), legalBtn('terms')])),
-    h('div', { class: 'footer-bottom' },
-      h('span', {}, `© ${new Date().getFullYear()} Omoluabi. Product demonstration.`),
-      h('span', { class: 'yo' }, 'Rooted in character. Connected by community.'))));
+      h('div', { class: 'foot-brand' }, logo(true),
+        h('p', {}, 'A digital home for Nigerians at home and across the diaspora.'),
+        h('p', { class: 'yo' }, 'Rooted in character. Connected by community.')),
+      col('Explore', [a('explore.html', 'Community'), a('businesses.html', 'Businesses'), a('events.html', 'Events'), a('opportunities.html', 'Opportunities'), a('community.html', 'Community Board')]),
+      col('Resources', [a('welcome.html', 'Relocation'), a('culture.html', 'Culture'), a('about.html#contact', 'Help Center')]),
+      col('Company', [a('about.html', 'About'), a('about.html#contact', 'Contact'), legalBtn('privacy', 'Privacy'), legalBtn('terms', 'Terms')]),
+      h('div', { class: 'foot-end' },
+        h('div', { class: 'socials' }, [['X', 'fa-x-twitter'], ['Instagram', 'fa-instagram'], ['YouTube', 'fa-youtube'], ['LinkedIn', 'fa-linkedin-in']].map(([name, ic]) =>
+          h('button', { class: 'social', type: 'button', 'aria-label': `Omoluabi on ${name}`, onclick: () => showSocial(name) }, icon(ic, 'brands')))),
+        h('p', {}, `© ${new Date().getFullYear()} Omoluabi. All rights reserved.`)))));
 }
 
 function appShell(main) {

@@ -41,7 +41,7 @@ HTML5, CSS3 and vanilla JavaScript (ES modules). Font Awesome and Google Fonts l
 
 ```
 *.html              14 pages plus 404.html
-css/                variables, reset, typography, components, layout, public, dashboard, responsive
+css/                variables, reset, typography, components, layout, public, dashboard, home, responsive
 js/                 shared modules (config, utils, auth, navigation, logo, cards, posts) and one script per page
 data/demo-data.js   all sample content
 assets/             photographs, logo mark and image credits
@@ -70,7 +70,7 @@ Any static server works, including the VS Code Live Server extension.
 
 ## Demo data
 
-Every member, business, event, mentor, opportunity and seeded post is fictional and labelled as a sample. Landing-page figures are illustrative. Photographs are from Pexels (see [assets/CREDITS.md](assets/CREDITS.md)); the people shown have no connection to the product. Relocation content is general information, not legal, immigration, financial or medical advice.
+Every member, business, event, mentor, opportunity and seeded post is fictional and labelled as a sample. Landing-page figures are illustrative. City photographs are from Pexels. All other photographs were supplied by the site owner and **their licences have not been verified** (see [assets/CREDITS.md](assets/CREDITS.md)); the people shown have no connection to the product. Relocation content is general information, not legal, immigration, financial or medical advice.
 
 ## Deployment
 

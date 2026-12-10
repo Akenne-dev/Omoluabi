@@ -9,6 +9,7 @@ export function getPosts() {
     posts = seedPosts.map(({ ago, ...p }) => ({ ...p, sample: true, created: Date.now() - ago * 3600e3 }));
     store.set(KEYS.posts, posts);
   }
+  posts.forEach((p) => { if (p.sample && p.image) p.image = seedPosts.find((s) => s.id === p.id)?.image; });
   return posts.sort((a, b) => b.created - a.created);
 }
 

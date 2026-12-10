@@ -89,4 +89,6 @@ $('#filters').addEventListener('submit', (e) => e.preventDefault());
 $('#filters').addEventListener('input', (e) => { filters[e.target.name] = e.target.value; render(); });
 $('#reset').addEventListener('click', reset);
 setupChips();
+const city = new URLSearchParams(location.search).get('city');
+if (CITIES.includes(city)) { $('#city').value = city; filters.city = city; }
 render();

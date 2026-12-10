@@ -1,9 +1,11 @@
 /* Buttons */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: var(--btn-h); padding: 0 22px; border-radius: var(--pill); border: 1px solid transparent; font-weight: 600; font-size: .92rem; line-height: 1.2; text-align: center; transition: background .2s, color .2s, border-color .2s, transform .15s, box-shadow .2s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: var(--btn-h); padding: 0 22px; border-radius: var(--r-sm); border: 1px solid transparent; font-weight: 600; font-size: .92rem; line-height: 1.2; text-align: center; transition: background .2s, color .2s, border-color .2s, transform .15s, box-shadow .2s; }
 .btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--emerald); color: #fff; }
-.btn-primary:hover { background: var(--forest); box-shadow: var(--shadow); }
-.btn-outline { border-color: var(--line); background: var(--surface); color: var(--heading); }
+.btn-primary { background: var(--forest); color: #fff; }
+.btn-primary:hover { background: var(--emerald); box-shadow: var(--shadow); }
+.btn-quiet { color: var(--heading); padding-inline: 12px; }
+.btn-quiet:hover { color: var(--link); text-decoration: underline; text-underline-offset: 4px; }
+.btn-outline { border-color: var(--field-line); background: var(--surface); color: var(--heading); }
 .btn-outline:hover { border-color: var(--emerald); color: var(--link); }
 .btn-light { background: #FAF9F5; color: #103F32; }
 .btn-light:hover { background: #fff; box-shadow: var(--shadow); }

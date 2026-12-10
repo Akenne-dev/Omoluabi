@@ -18,7 +18,9 @@
   .aside { position: static; }
   .mosaic { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: repeat(3, 1fr); }
-  .footer-grid > div:first-child { grid-column: 1 / -1; }
+  .foot-brand, .foot-end { grid-column: 1 / -1; }
+  .foot-end { text-align: left; }
+  .socials { justify-content: flex-start; }
 }
 
 /* App shell: sidebar becomes a drawer plus bottom navigation */
@@ -62,7 +64,7 @@
   .filters { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .filters > :first-child { grid-column: 1 / -1; }
   .chips.scroll { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--gutter) * -1); padding: 3px var(--gutter) 8px; scrollbar-width: none; }
-  .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 22px; }
   .hero .row-wrap .btn { width: 100%; }
   .hero-chip { right: 0; bottom: 0; max-width: 48%; padding: 11px 12px; font-size: .75rem; }
   .hero-chip i { display: none; }

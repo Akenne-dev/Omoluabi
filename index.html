@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>OMOLUABI | The Global Nigerian Community</title>
-  <meta name="description" content="Omoluabi is the global Nigerian community: find your people, discover businesses and events, and celebrate your heritage.">
+  <meta name="description" content="Omoluabi is the global Nigerian community: find your people, discover businesses and events, and celebrate Yoruba and Nigerian heritage.">
   <meta name="theme-color" content="#103F32">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Omoluabi">
   <meta property="og:title" content="OMOLUABI | The Global Nigerian Community">
-  <meta property="og:description" content="Omoluabi is the global Nigerian community: find your people, discover businesses and events, and celebrate your heritage.">
-  <meta property="og:image" content="assets/images/friends-laughing.jpg">
+  <meta property="og:description" content="Omoluabi is the global Nigerian community: find your people, discover businesses and events, and celebrate Yoruba and Nigerian heritage.">
+  <meta property="og:image" content="assets/images/friends-london.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="assets/logo/mark.svg" type="image/svg+xml">
@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/public.css">
   <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/home.css">
   <link rel="stylesheet" href="css/responsive.css">
   <script type="module" src="js/home.js"></script>
 </head>
@@ -33,113 +34,123 @@
 <script>if (location.protocol === 'file:') document.write('<p class="notice" style="margin:16px"><strong>Open Omoluabi through a web server or the live site.</strong> Browsers block its scripts when a page is opened directly from a folder, so menus and forms will not work.</p>');</script>
 <noscript><p class="notice" style="margin:16px">Omoluabi needs JavaScript for navigation and interactive features. Please enable it and reload.</p></noscript>
 <main>
-<section class="hero"><div class="container hero-grid">
-  <div>
-    <p class="eyebrow">The Global Nigerian Community</p>
-    <h1>Wherever life takes you, <em class="accent">your people</em> are closer than you think.</h1>
-    <p class="lead">Discover a global community of Nigerians. Build meaningful connections, find opportunities, celebrate our culture and create a sense of home wherever you are.</p>
-    <div class="row-wrap">
+<section class="h-hero">
+  <div class="h-hero-copy">
+    <h1>Wherever life takes you,<br>your people are closer<br><em>than you think.</em></h1>
+    <p>Connect with Nigerians across the world. Discover opportunities, support Nigerian businesses, celebrate our culture, and build a sense of home wherever you are.</p>
+    <div class="h-actions">
       <a class="btn btn-primary" href="signup.html" data-guest-only>Join the Community <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-      <a class="btn btn-primary" href="dashboard.html" data-member-only hidden>Go to my dashboard <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn-primary" href="dashboard.html" data-member-only hidden>My dashboard <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       <a class="btn btn-outline" href="#discover">Explore Omoluabi</a>
     </div>
-    <p class="hero-tagline">Your roots. Your people. Your world.</p>
   </div>
-  <div class="hero-art">
-    <img src="assets/images/friends-laughing.jpg" alt="Two friends laughing together on a sofa in Lagos" class="main" fetchpriority="high" decoding="async">
-    <img src="assets/images/friends-outdoors.jpg" alt="Three young men smiling together outdoors" class="inset" fetchpriority="high" decoding="async">
-    <div class="hero-chip"><i class="fa-solid fa-people-group" aria-hidden="true"></i><span>Rooted in character.<br>Connected by community.</span></div>
+  <div class="h-hero-media">
+    <img src="assets/images/friends-london.jpg" alt="Friends in Yoruba head ties and beads laughing together outside" fetchpriority="high" decoding="async">
+    <p class="h-pin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><strong>Lagos · London · Toronto · Abuja</strong>One community, everywhere.</span></p>
+  </div>
+</section>
+
+<section class="h-stats" aria-labelledby="stats-title"><div class="h-wrap">
+  <h2 id="stats-title">One community. <br>A thousand possibilities.</h2>
+  <ul class="h-stat-list">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><circle cx="5" cy="10" r="2"/><circle cx="19" cy="10" r="2"/><path d="M7 19c0-3 2-5 5-5s5 2 5 5M2 18c0-2 1-4 3-4M22 18c0-2-1-4-3-4"/></svg><span><b><span class="long">50,000+</span><span class="short">50K+</span></b><span class="label">Nigerians Worldwide</span><small>(Demo)</small></span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><circle cx="4" cy="5" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="4" cy="19" r="2"/><circle cx="20" cy="19" r="2"/><path d="M5.5 6.5 10 10M18.5 6.5 14 10M5.5 17.5 10 14M18.5 17.5 14 14"/></svg><span><b><span class="long">1,200+</span><span class="short">1.2K+</span></b><span class="label">Communities &amp; Networks</span><small>(Demo)</small></span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 5 4h14l2 5c0 3-4 3-4.500 0-.500 3-4 3-4.500 0-.500 3-4 3-4.500 0C7 12 3 12 3 9ZM5 12v8h14v-8M10 20v-5h4v5"/></svg><span><b><span class="long">3,500+</span><span class="short">3.5K+</span></b><span class="label">Businesses to Discover</span><small>(Demo)</small></span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 12h18M10 12v2h4v-2"/></svg><span><b><span class="long">8,000+</span><span class="short">8K+</span></b><span class="label">Opportunities to Explore</span><small>(Demo)</small></span></li>
+  </ul>
+  <p class="h-demo-note">Illustrative demo figures, not real platform metrics.</p>
+</div></section>
+
+<section class="h-features" id="discover"><div class="h-wrap">
+  <div class="h-features-head"><h2 class="h-rule">Everything you need to feel connected.</h2><p>A single platform for community, business, culture, opportunities and diaspora support.</p></div>
+  <div class="h-cards">
+    <a class="h-card" href="explore.html"><img src="assets/images/aso-oke-trio.jpg" alt="Three people in matching aṣọ òkè with beads" loading="lazy" decoding="async"><span class="h-card-body"><h3>Find Your<br>Community</h3><span class="h-card-text">Meet like-minded Nigerians across cities and countries.</span><span class="h-more">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span></a>
+    <a class="h-card" href="businesses.html"><img src="assets/images/aso-oke-portrait.jpg" alt="A woman in cream aṣọ òkè, gèlè and gold jewellery" loading="lazy" decoding="async"><span class="h-card-body"><h3>Discover<br>Nigerian Businesses</h3><span class="h-card-text">Support and shop from Nigerian-owned businesses worldwide.</span><span class="h-more">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span></a>
+    <a class="h-card" href="events.html"><img src="assets/images/sekere-green.jpg" alt="A woman in green and white holding up a beaded ṣẹ̀kẹ̀rẹ̀" loading="lazy" decoding="async"><span class="h-card-body"><h3>Explore Events</h3><span class="h-card-text">From cultural festivals to networking and social meetups.</span><span class="h-more">View Events <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span></a>
+    <a class="h-card" href="opportunities.html"><img src="assets/images/agbada-men.jpg" alt="Two men in black and white agbádá holding horsetail whisks" loading="lazy" decoding="async"><span class="h-card-body"><h3>Access<br>Opportunities</h3><span class="h-card-text">Find mentorship, jobs, scholarships and career resources.</span><span class="h-more">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span></a>
+    <a class="h-card" href="welcome.html"><img src="assets/images/airport.jpg" alt="Travellers walking through an airport terminal" loading="lazy" decoding="async"><span class="h-card-body"><h3>Settle In With<br>Confidence</h3><span class="h-card-text">Relocation guides, housing, student support and life-abroad tips.</span><span class="h-more">Get Started <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span></a>
+    <a class="h-card" href="culture.html"><img src="assets/images/talking-drummer.jpg" alt="A drummer in golden agbádá playing a gángan talking drum" loading="lazy" decoding="async"><span class="h-card-body"><h3>Celebrate<br>Your Heritage</h3><span class="h-card-text">Explore Yoruba values, Nigerian culture and the Omoluabi way of life.</span><span class="h-more">Learn More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span></a>
   </div>
 </div></section>
 
-<section class="section section-forest"><div class="container">
-  <div class="section-head"><p class="eyebrow">Our vision</p><h2>One community. A thousand possibilities.</h2><p class="lead">A single home for the connections that usually live across a hundred group chats.</p></div>
-  <div class="stats">
-    <div class="stat"><b>40+</b><span>countries with Nigerians we hope to reach</span></div>
-    <div class="stat"><b>120</b><span>communities and connection circles</span></div>
-    <div class="stat"><b>850</b><span>businesses to discover</span></div>
-    <div class="stat"><b>300</b><span>opportunities to explore</span></div>
-  </div>
-  <p class="note muted" style="margin-top:26px"><i class="fa-solid fa-circle-info" aria-hidden="true"></i>Illustrative figures for this demonstration. They are not real platform metrics.</p>
-</div></section>
+<section class="h-cities" aria-labelledby="cities-title">
+  <div class="h-cities-photo"><img src="assets/images/city-london.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="h-cities-copy"><h2 id="cities-title">From Lagos to London.<br>From Abuja to Toronto.</h2><p>A global network of Nigerians, united by culture, character and community.</p></div>
+  <ul class="h-tiles">
+    <li><a href="explore.html?city=Lagos"><img src="assets/images/city-lagos.jpg" alt="" loading="lazy" decoding="async"><span>Lagos<small lang="yo">Èkó</small></span></a></li>
+    <li><a href="explore.html?city=London"><img src="assets/images/city-london.jpg" alt="" loading="lazy" decoding="async"><span>London<small lang="yo">Ìlú Ọba</small></span></a></li>
+    <li><a href="explore.html?city=Abuja"><img src="assets/images/city-abuja.jpg" alt="" loading="lazy" decoding="async"><span>Abuja<small lang="yo">Àbújá</small></span></a></li>
+    <li><a href="explore.html?city=Toronto"><img src="assets/images/city-toronto.jpg" alt="" loading="lazy" decoding="async"><span>Toronto<small lang="yo">Kánádà</small></span></a></li>
+    <li><a href="explore.html?city=Manchester"><img src="assets/images/city-manchester.jpg" alt="" loading="lazy" decoding="async"><span>Manchester</span></a></li>
+    <li><a href="explore.html?city=Birmingham"><img src="assets/images/city-birmingham.jpg" alt="" loading="lazy" decoding="async"><span>Birmingham</span></a></li>
+    <li><a href="explore.html?city=Dublin"><img src="assets/images/city-dublin.jpg" alt="" loading="lazy" decoding="async"><span>Dublin</span></a></li>
+    <li><a href="explore.html?city=New%20York"><img src="assets/images/city-newyork.jpg" alt="" loading="lazy" decoding="async"><span>New York</span></a></li>
+  </ul>
+</section>
 
-<section class="section" id="discover"><div class="container">
-  <div class="section-head center"><p class="eyebrow">Discover</p><h2>Everything you need to feel connected.</h2></div>
+<section class="section section-soft" aria-labelledby="asa-title"><div class="container">
+  <div class="section-head"><p class="eyebrow"><span lang="yo">Àṣà wa</span> · Our culture</p><h2 id="asa-title">Taste it. Wear it. Drum it. Dance it.</h2><p class="lead">Yoruba life is rich in food, cloth, music and celebration. Carry these words with you, wherever you are.</p></div>
   <div class="grid grid-3">
-    <article class="card card-hover feature">
-      <div class="card-media"><img src="assets/images/women-gathering.jpg" alt="A group of women smiling together" loading="lazy" decoding="async"></div>
-      <div class="card-body"><span class="icon-badge"><i class="fa-solid fa-user-group" aria-hidden="true"></i></span><h3>Find Your Community</h3><p class="muted small">Meet Nigerians in your city or field who share your interests.</p><div class="card-foot"><a class="text-link" href="explore.html">Discover people <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div>
-    </article>
-    <article class="card card-hover feature">
-      <div class="card-media"><img src="assets/images/tailor.jpg" alt="A tailor sewing bright fabric" loading="lazy" decoding="async"></div>
-      <div class="card-body"><span class="icon-badge"><i class="fa-solid fa-store" aria-hidden="true"></i></span><h3>Discover Nigerian Businesses</h3><p class="muted small">Food, fashion, photography and services run by our own.</p><div class="card-foot"><a class="text-link" href="businesses.html">Browse directory <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div>
-    </article>
-    <article class="card card-hover feature">
-      <div class="card-media"><img src="assets/images/festival-drums.jpg" alt="Drummers performing at a festival" loading="lazy" decoding="async"></div>
-      <div class="card-body"><span class="icon-badge"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span><h3>Explore Events</h3><p class="muted small">Festivals, networking nights and socials to look forward to.</p><div class="card-foot"><a class="text-link" href="events.html">See events <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div>
-    </article>
-    <article class="card card-hover feature">
-      <div class="card-media"><img src="assets/images/team-laptop.jpg" alt="Three colleagues looking at a laptop" loading="lazy" decoding="async"></div>
-      <div class="card-body"><span class="icon-badge"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span><h3>Access Opportunities</h3><p class="muted small">Mentorship, career support and professional circles.</p><div class="card-foot"><a class="text-link" href="opportunities.html">Find opportunities <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div>
-    </article>
-    <article class="card card-hover feature">
-      <div class="card-media"><img src="assets/images/traveller.jpg" alt="A traveller walking through an airport with a suitcase" loading="lazy" decoding="async"></div>
-      <div class="card-body"><span class="icon-badge"><i class="fa-solid fa-plane-departure" aria-hidden="true"></i></span><h3>Settle In With Confidence</h3><p class="muted small">Checklists and official links for life in a new country.</p><div class="card-foot"><a class="text-link" href="welcome.html">Open the guide <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div>
-    </article>
-    <article class="card card-hover feature">
-      <div class="card-media"><img src="assets/images/elder-agbada.jpg" alt="An elder in a blue agbada" loading="lazy" decoding="async"></div>
-      <div class="card-body"><span class="icon-badge"><i class="fa-solid fa-drum" aria-hidden="true"></i></span><h3>Celebrate Your Heritage</h3><p class="muted small">Greetings, proverbs and the values behind our name.</p><div class="card-foot"><a class="text-link" href="culture.html">Visit the cultural corner <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div>
-    </article>
+    <article class="card card-hover h-asa"><div class="card-media"><img src="assets/images/amala.jpg" alt="A bowl of àmàlà with ewédú, gbẹ̀gìrì and stew" loading="lazy" decoding="async"></div><div class="card-body"><h3><span lang="yo">Oúnjẹ</span> <small>Food</small></h3><dl><div><dt lang="yo">Àmàlà</dt><dd>yam-flour swallow</dd></div><div><dt lang="yo">Ewédú</dt><dd>jute leaf soup</dd></div><div><dt lang="yo">Gbẹ̀gìrì</dt><dd>bean soup</dd></div><div><dt lang="yo">Ata</dt><dd>pepper</dd></div></dl></div></article>
+    <article class="card card-hover h-asa"><div class="card-media"><img src="assets/images/pounded-yam.jpg" alt="Pounded yam served with ẹ̀gúsí soup" loading="lazy" decoding="async"></div><div class="card-body"><h3><span lang="yo">Àsè</span> <small>The feast</small></h3><dl><div><dt lang="yo">Iyán</dt><dd>pounded yam</dd></div><div><dt lang="yo">Ẹ̀gúsí</dt><dd>melon seed soup</dd></div><div><dt lang="yo">Ìrẹsì</dt><dd>rice</dd></div><div><dt lang="yo">Dòdò</dt><dd>fried plantain</dd></div></dl></div></article>
+    <article class="card card-hover h-asa"><div class="card-media"><img src="assets/images/aso-oke-portrait.jpg" alt="A woman in cream aṣọ òkè, gèlè and gold jewellery" loading="lazy" decoding="async"></div><div class="card-body"><h3><span lang="yo">Aṣọ</span> <small>Dress</small></h3><dl><div><dt lang="yo">Aṣọ òkè</dt><dd>hand-woven cloth</dd></div><div><dt lang="yo">Gèlè</dt><dd>head tie</dd></div><div><dt lang="yo">Agbádá</dt><dd>flowing robe</dd></div><div><dt lang="yo">Ìlẹ̀kẹ̀</dt><dd>beads</dd></div></dl></div></article>
+    <article class="card card-hover h-asa"><div class="card-media"><img src="assets/images/drummers-trio.jpg" alt="Drummers in striped aṣọ òkè with a woman in a red gèlè" loading="lazy" decoding="async"></div><div class="card-body"><h3><span lang="yo">Ìlù</span> <small>Drumming</small></h3><dl><div><dt lang="yo">Gángan</dt><dd>talking drum</dd></div><div><dt lang="yo">Bàtá</dt><dd>sacred double-headed drum</dd></div><div><dt lang="yo">Ṣẹ̀kẹ̀rẹ̀</dt><dd>beaded gourd rattle</dd></div><div><dt lang="yo">Orin</dt><dd>song</dd></div></dl></div></article>
+    <article class="card card-hover h-asa"><div class="card-media"><img src="assets/images/aso-oke-dancers.jpg" alt="A woman dancing among drummers in Yoruba dress" loading="lazy" decoding="async"></div><div class="card-body"><h3><span lang="yo">Ijó</span> <small>Dance</small></h3><dl><div><dt lang="yo">Ijó</dt><dd>dance</dd></div><div><dt lang="yo">Ayọ̀</dt><dd>joy</dd></div><div><dt lang="yo">Eré</dt><dd>play</dd></div><div><dt lang="yo">Àríyá</dt><dd>merriment</dd></div></dl></div></article>
+    <article class="card card-hover h-asa"><div class="card-media"><img src="assets/images/red-aso-oke-women.jpg" alt="Women in red aṣọ òkè and head ties at a celebration" loading="lazy" decoding="async"></div><div class="card-body"><h3><span lang="yo">Ayẹyẹ</span> <small>Celebration</small></h3><dl><div><dt lang="yo">Ìgbéyàwó</dt><dd>wedding</dd></div><div><dt lang="yo">Ìsọmọlórúkọ</dt><dd>naming ceremony</dd></div><div><dt lang="yo">Aṣọ ẹbí</dt><dd>family dress</dd></div><div><dt lang="yo">Ọdún</dt><dd>festival, year</dd></div></dl></div></article>
   </div>
 </div></section>
 
-<section class="section section-soft"><div class="container">
-  <div class="section-head"><p class="eyebrow">How it works</p><h2>Three steps to feeling at home.</h2></div>
-  <ol class="steps" style="list-style:none">
-    <li class="step"><b>01</b><h3>Join the community.</h3><p class="muted">Create your profile and tell us where you are and what you care about.</p></li>
-    <li class="step"><b>02</b><h3>Discover your people and opportunities.</h3><p class="muted">Search by city, profession and interest. Save what matters.</p></li>
-    <li class="step"><b>03</b><h3>Connect, contribute and grow.</h3><p class="muted">Share advice, show up to events and lift someone else as you rise.</p></li>
-  </ol>
+<section class="section section-forest h-words" aria-labelledby="oro-title"><div class="container">
+  <div class="section-head"><p class="eyebrow"><span lang="yo">Ọ̀rọ̀ Yorùbá</span> · Words of home</p><h2 id="oro-title">Nílé àti lókè òkun.</h2><p class="lead">At home and abroad, these words keep us close.</p></div>
+  <ul class="h-word-grid">
+    <li><b lang="yo">Ilé</b><span>Home</span></li>
+    <li><b lang="yo">Ìdílé</b><span>Family</span></li>
+    <li><b lang="yo">Ọ̀rẹ́</b><span>Friend</span></li>
+    <li><b lang="yo">Àdúgbò</b><span>Neighbourhood</span></li>
+    <li><b lang="yo">Ìfẹ́</b><span>Love</span></li>
+    <li><b lang="yo">Ìṣọ̀kan</b><span>Unity</span></li>
+    <li><b lang="yo">Àlàáfíà</b><span>Peace and wellbeing</span></li>
+    <li><b lang="yo">Ìrètí</b><span>Hope</span></li>
+    <li><b lang="yo">Ọgbọ́n</b><span>Wisdom</span></li>
+    <li><b lang="yo">Ìmọ̀</b><span>Knowledge</span></li>
+    <li><b lang="yo">Iṣẹ́</b><span>Work</span></li>
+    <li><b lang="yo">Ọjà</b><span>Market</span></li>
+  </ul>
+  <blockquote class="h-diaspora"><p lang="yo">Àjò kì í dùn, kí onílé má re’lé.</p><cite>However sweet the journey, the traveller still returns home. A proverb for everyone in the diaspora.</cite></blockquote>
+  <div class="row-wrap"><a class="btn btn-light" href="culture.html#words">Learn more Yoruba words <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
 </div></section>
 
 <section class="section"><div class="container">
-  <div class="section-head row"><div><p class="eyebrow">Community highlights</p><h2>Find your circle.</h2><p class="muted small">Sample community categories, not verified organisations.</p></div><a class="text-link" href="explore.html">Explore members <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+  <div class="section-head row"><div><p class="eyebrow"><span lang="yo">Àwùjọ</span> · Community highlights</p><h2>Find your circle.</h2><p class="muted small">Sample community categories, not verified organisations.</p></div><a class="text-link" href="explore.html">Explore members <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
   <div class="mosaic">
-    <a href="explore.html"><img src="assets/images/boardroom.jpg" alt="Professionals meeting around a table" loading="lazy" decoding="async"><div><h3>Nigerian professionals in London</h3><p>Career conversations and introductions.</p></div></a>
-    <a href="explore.html"><img src="assets/images/students.jpg" alt="Students talking around an outdoor table" loading="lazy" decoding="async"><div><h3>Nigerian students in Birmingham</h3><p>Study, housing and friendship.</p></div></a>
-    <a href="explore.html"><img src="assets/images/entrepreneurs.jpg" alt="Two women founders holding laptops" loading="lazy" decoding="async"><div><h3>Nigerian entrepreneurs in Manchester</h3><p>Founders helping founders.</p></div></a>
-    <a href="explore.html"><img src="assets/images/photographer.jpg" alt="A photographer holding a camera outdoors" loading="lazy" decoding="async"><div><h3>Nigerian creatives across the diaspora</h3><p>Share work and find collaborators.</p></div></a>
+    <a href="explore.html"><img src="assets/images/red-celebration.jpg" alt="Three people in red aṣọ òkè and coral beads" loading="lazy" decoding="async"><div><h3>Nigerian professionals in London</h3><p>Ẹgbẹ́ òṣìṣẹ́ · Career circles.</p></div></a>
+    <a href="explore.html"><img src="assets/images/gele-smile.jpg" alt="A smiling woman in glasses and a gold gèlè" loading="lazy" decoding="async"><div><h3>Nigerian students in Birmingham</h3><p>Ẹgbẹ́ akẹ́kọ̀ọ́ · Study and friendship.</p></div></a>
+    <a href="explore.html"><img src="assets/images/royal-family.jpg" alt="A family in coordinated aṣọ òkè around a seated elder" loading="lazy" decoding="async"><div><h3>Nigerian families in Manchester</h3><p>Ìdílé · Raising children with culture.</p></div></a>
+    <a href="explore.html"><img src="assets/images/festival-elder.jpg" alt="An elder in green and gold agbádá at a festival" loading="lazy" decoding="async"><div><h3>Elders and mentors everywhere</h3><p>Àwọn àgbà · Guidance and wisdom.</p></div></a>
   </div>
 </div></section>
 
 <section class="section section-soft"><div class="container">
-  <div class="section-head row"><div><p class="eyebrow">Support our people</p><h2>Businesses worth discovering.</h2><p class="muted small">Fictional demonstration listings.</p></div><a class="text-link" href="businesses.html">View all businesses <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+  <div class="section-head row"><div><p class="eyebrow"><span lang="yo">Ọjà wa</span> · Our marketplace</p><h2>Businesses worth discovering.</h2><p class="muted small">Fictional demonstration listings.</p></div><a class="text-link" href="businesses.html">View all businesses <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
   <div class="grid grid-3" id="home-businesses"></div>
 </div></section>
 
 <section class="section"><div class="container">
-  <div class="section-head row"><div><p class="eyebrow">Coming up</p><h2>Moments to look forward to.</h2><p class="muted small">Demo event listings. No tickets or bookings.</p></div><a class="text-link" href="events.html">All events <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+  <div class="section-head row"><div><p class="eyebrow"><span lang="yo">Ayẹyẹ</span> · Coming up</p><h2>Moments to look forward to.</h2><p class="muted small">Demo event listings. No tickets or bookings.</p></div><a class="text-link" href="events.html">All events <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
   <div class="grid grid-4" id="home-events"></div>
 </div></section>
 
-<section class="section section-forest"><div class="container split">
-  <div class="stack">
-    <p class="eyebrow">Our philosophy</p>
-    <h2>More than a name. A way of life.</h2>
-    <p class="lead">In Yoruba thought, an <span lang="yo">ọmọlúàbí</span> is a person of good character: truthful, respectful, humble and responsible to others. It is the standard we hope this community keeps, and it is open to every Nigerian and every friend of Nigeria.</p>
-    <p class="proverb-big" lang="yo">Ìwà l’ẹwà.</p>
-    <p class="lead">“Character is beauty.”</p>
-    <div class="row-wrap"><a class="btn btn-light" href="culture.html">Discover Our Values</a></div>
-  </div>
-  <img src="assets/images/elder-agbada.jpg" alt="A smiling elder wearing a blue agbada and cap" class="image-frame" loading="lazy" decoding="async">
-</div></section>
+<section class="h-iwa" aria-labelledby="iwa-title">
+  <div class="h-iwa-word"><h2 id="iwa-title" lang="yo">Ìwà l’ẹwà.</h2><p>Character is beauty.</p></div>
+  <div class="h-iwa-photo"><img src="assets/images/green-gele.jpg" alt="A woman in an emerald green gèlè and aṣọ òkè" loading="lazy" decoding="async"></div>
+  <div class="h-iwa-copy"><h3>Rooted in character.<br>Connected by community.</h3><p>Omoluabi is more than a word. It is a way of life that values integrity, respect, responsibility and excellence.</p><a class="btn h-btn-gold" href="culture.html">Discover Our Values <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+</section>
 
-<section class="section cta"><div class="container"><div class="cta-box">
-  <h2>Your story belongs here.</h2>
-  <p>Join a growing community built on connection, character and shared possibilities.</p>
-  <a class="btn btn-light" href="signup.html" data-guest-only>Become a Member</a>
-  <a class="btn btn-light" href="dashboard.html" data-member-only hidden>Go to my dashboard</a>
-</div></div></section>
+<section class="h-cta" aria-labelledby="cta-title">
+  <div class="h-cta-photo"><img src="assets/images/red-celebration.jpg" alt="Three people in red aṣọ òkè and coral beads" loading="lazy" decoding="async"></div>
+  <div class="h-cta-copy"><h2 id="cta-title">Your story belongs here.</h2><p>Join a growing community of Nigerians building, supporting and celebrating each other across the world.</p></div>
+  <div class="h-cta-action"><a class="btn btn-primary" href="signup.html" data-guest-only>Become a Member <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a class="btn btn-primary" href="dashboard.html" data-member-only hidden>My dashboard <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+</section>
 </main>
 </body>
 </html>
