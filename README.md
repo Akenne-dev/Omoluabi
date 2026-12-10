@@ -2,6 +2,8 @@
 
 **The Global Nigerian Community.** *Your roots. Your people. Your world.*
 
+**Live demo:** https://omoluabi-ng.vercel.app
+
 Omoluabi is a front-end prototype of a community platform connecting Nigerians at home and across the diaspora. It is named for the Yoruba idea of the *ọmọlúàbí*, a person of good character, and welcomes Nigerians of every ethnic group.
 
 > **Rooted in character. Connected by community.**
