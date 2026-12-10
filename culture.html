@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Culture & Omoluabi Values | OMOLUABI</title>
+  <meta name="description" content="The meaning of Omoluabi: Yoruba values of good character, with proverbs, greetings and the Omoluabi Code.">
+  <meta name="theme-color" content="#103F32">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omoluabi">
+  <meta property="og:title" content="Culture & Omoluabi Values | OMOLUABI">
+  <meta property="og:description" content="The meaning of Omoluabi: Yoruba values of good character, with proverbs, greetings and the Omoluabi Code.">
+  <meta property="og:image" content="assets/images/elder-agbada.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/public.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/culture.js"></script>
+</head>
+<body data-shell="auto">
+<noscript><p class="notice" style="margin:16px">Omoluabi needs JavaScript for navigation and interactive features. Please enable it and reload.</p></noscript>
+<main>
+<section class="page-hero"><div class="container">
+  <div class="stack"><p class="eyebrow">Yoruba heritage</p><h1>Rooted in heritage. Guided by character.</h1><p class="lead">Omoluabi is more than a word. It is a philosophy of living with integrity, respect, humility and responsibility.</p></div>
+  <img src="assets/images/agbada-portrait.jpg" alt="A man in an embroidered light blue agbada" fetchpriority="high" decoding="async">
+</div></section>
+<section class="section"><div class="container split">
+  <div class="stack prose">
+    <p class="eyebrow">The meaning</p>
+    <h2>What is an <span lang="yo">ọmọlúàbí</span>?</h2>
+    <p><strong lang="yo">Ọmọlúàbí</strong> describes a person of good character, moral integrity and admirable conduct. To be called one is high praise. It speaks less about wealth or titles than about how someone treats others.</p>
+    <p>The idea is deeply associated with Yoruba thought, in which <span lang="yo">ìwà</span> (character) is central to what makes a person and a life good. It is taught at home through correction, example, proverbs and greetings.</p>
+    <p class="notice"><i class="fa-solid fa-earth-africa" aria-hidden="true"></i><span>Nigeria is culturally diverse, with hundreds of languages. Not all Nigerians speak Yoruba or share the same customs. Many peoples hold their own cherished words for good character.</span></p>
+  </div>
+  <img src="assets/images/talking-drum.jpg" alt="A Yoruba talking drum against vivid green fabric" class="image-frame" loading="lazy" decoding="async">
+</div></section>
+
+<section class="section section-soft"><div class="container">
+  <div class="section-head"><p class="eyebrow">Seven values</p><h2>The qualities of good character.</h2><p class="muted">Choose a value to reflect on it.</p></div>
+  <div class="value-list" id="values"></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><p class="eyebrow">Wisdom of the elders</p><h2>Proverbs we carry with us.</h2></div>
+  <div class="proverb-row">
+    <h3 lang="yo">Ìwà l’ẹwà.</h3>
+    <div class="stack"><p><strong>Character is beauty.</strong></p><p class="muted">A person’s true beauty is reflected in their character, not merely their physical appearance or material possessions.</p></div>
+  </div>
+  <div class="proverb-row">
+    <h3 lang="yo">Àgbà kì í wà lọ́jà, kí orí ọmọ titun wọ́.</h3>
+    <div class="stack"><p><strong>An elder does not stand by in the market while a newborn’s head tilts out of place.</strong></p><p class="muted">The image is of a baby carried on its mother’s back. Elders and experienced people have a responsibility to notice, to speak up and to guide the younger generation.</p></div>
+  </div>
+  <div class="card card-pad proverb-card stack" style="margin-top:12px">
+    <p class="eyebrow">Today’s proverb</p>
+    <div aria-live="polite" class="stack"><p class="yo" id="daily-yo" lang="yo"></p><p><strong id="daily-en"></strong></p><p class="muted" id="daily-note"></p></div>
+    <div><button type="button" class="btn btn-outline btn-sm" id="next-proverb"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Show another</button></div>
+  </div>
+</div></section>
+
+<section class="section section-soft"><div class="container">
+  <div class="section-head"><p class="eyebrow">Say it in Yoruba</p><h2>Greetings and everyday expressions.</h2><p class="muted">Greetings carry respect. The plural or honorific <span lang="yo">Ẹ</span> is used for elders and groups.</p></div>
+  <div class="phrase-table">
+    <div class="phrase"><b lang="yo">Ẹ kú àárọ̀</b><span>Good morning</span></div>
+    <div class="phrase"><b lang="yo">Ẹ kú ọ̀sán</b><span>Good afternoon</span></div>
+    <div class="phrase"><b lang="yo">Ẹ kú ìrọ̀lẹ́</b><span>Good evening</span></div>
+    <div class="phrase"><b lang="yo">Ẹ káàbọ̀</b><span>Welcome</span></div>
+    <div class="phrase"><b lang="yo">Báwo ni?</b><span>How are you? (informal)</span></div>
+    <div class="phrase"><b lang="yo">Ṣé dáadáa ni?</b><span>Are you well?</span></div>
+    <div class="phrase"><b lang="yo">Ẹ ṣé</b><span>Thank you (to an elder or a group)</span></div>
+    <div class="phrase"><b lang="yo">Ẹ kú iṣẹ́</b><span>Greetings to someone at work</span></div>
+    <div class="phrase"><b lang="yo">Ó dàbọ̀</b><span>Goodbye</span></div>
+    <div class="phrase"><b lang="yo">Ẹ pẹ̀lẹ́</b><span>A gentle greeting, also used for sympathy</span></div>
+    <div class="phrase"><b lang="yo">Ẹ kú alẹ́</b><span>Good evening (after dark)</span></div>
+    <div class="phrase"><b lang="yo">Ó dàárọ̀</b><span>Good night, until morning</span></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><p class="eyebrow">Living heritage</p><h2>Celebrating Nigerian traditions.</h2></div>
+  <div class="grid grid-3">
+    <article class="card card-hover"><div class="card-media"><img src="assets/images/traditional-couple.jpg" alt="A couple in traditional attire embracing" loading="lazy" decoding="async"></div><div class="card-body"><h3>Dress and celebration</h3><p class="muted small">Weddings, naming ceremonies and festivals bring out fabric, colour and coordinated aso ebi. Styles differ greatly between communities.</p></div></article>
+    <article class="card card-hover"><div class="card-media"><img src="assets/images/talking-drum.jpg" alt="A Yoruba talking drum resting against green fabric" loading="lazy" decoding="async"></div><div class="card-body"><h3>Music that speaks</h3><p class="muted small">The Yoruba talking drum can follow the rise and fall of speech. Across Nigeria, music carries history, praise and news.</p></div></article>
+    <article class="card card-hover"><div class="card-media"><img src="assets/images/jollof-pot.jpg" alt="A large pot of jollof rice cooking outdoors" loading="lazy" decoding="async"></div><div class="card-body"><h3>Food and hospitality</h3><p class="muted small">A guest is fed. Whether it is jollof, tuwo, ofe or banga, sharing food is how many families say you are welcome.</p></div></article>
+    <article class="card card-hover"><div class="card-media"><img src="assets/images/elder-agbada.jpg" alt="A smiling elder in blue agbada" loading="lazy" decoding="async"></div><div class="card-body"><h3>Respect for elders</h3><p class="muted small">In many Yoruba homes the young greet elders by kneeling or prostrating. Other Nigerian peoples have their own forms of honour.</p></div></article>
+    <article class="card card-hover"><div class="card-media"><img src="assets/images/family.jpg" alt="A family of five smiling together" loading="lazy" decoding="async"></div><div class="card-body"><h3>Family and community</h3><p class="muted small">Raising a child and caring for relatives are often shared work, stretching across households and sometimes continents.</p></div></article>
+    <article class="card card-hover"><div class="card-media"><img src="assets/images/women-gathering.jpg" alt="Women standing together" loading="lazy" decoding="async"></div><div class="card-body"><h3>Community responsibility</h3><p class="muted small">Town unions, faith groups and savings circles such as esusu show a long habit of looking after one another.</p></div></article>
+  </div>
+</div></section>
+
+<section class="section section-forest" id="code"><div class="container">
+  <div class="section-head"><p class="eyebrow">Our commitment</p><h2>The Omoluabi Code</h2><p class="lead">Six promises we invite every member to make.</p></div>
+  <ol class="code-list" style="list-style:none">
+    <li>I choose integrity over convenience.</li>
+    <li>I treat people with respect.</li>
+    <li>I celebrate the success of others.</li>
+    <li>I take responsibility for my actions.</li>
+    <li>I uplift my community.</li>
+    <li>I remain proud of my roots.</li>
+  </ol>
+  <div class="stack" style="align-items:center;margin-top:36px;text-align:center">
+    <button type="button" class="btn btn-light" id="pledge" aria-pressed="false">I Embrace the Omoluabi Values</button>
+    <p class="small muted" id="pledge-join" hidden><button type="button" class="linklike" style="color:#E2CB9B">Join</button> to keep your pledge on your profile.</p>
+  </div>
+  <div class="pledged" id="pledge-message" role="status" hidden><h3>Ẹ ṣé. Thank you.</h3><p id="pledge-text"></p><button type="button" class="linklike" id="pledge-undo" style="color:#E2CB9B">Undo pledge</button></div>
+</div></section>
+</main>
+</body>
+</html>

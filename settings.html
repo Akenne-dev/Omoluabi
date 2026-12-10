@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Settings | OMOLUABI</title>
+  <meta name="description" content="Manage your Omoluabi demo account preferences.">
+  <meta name="theme-color" content="#103F32">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omoluabi">
+  <meta property="og:title" content="Settings | OMOLUABI">
+  <meta property="og:description" content="Manage your Omoluabi demo account preferences.">
+  <meta property="og:image" content="assets/images/friends-laughing.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/public.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/settings.js"></script>
+</head>
+<body data-shell="member">
+<noscript><p class="notice" style="margin:16px">Omoluabi needs JavaScript for navigation and interactive features. Please enable it and reload.</p></noscript>
+<main>
+<div class="container" style="padding-block:28px 64px">
+  <h1 style="font-size:2rem;margin-bottom:22px">Settings</h1>
+  <div class="settings">
+    <nav class="settings-nav" aria-label="Settings sections"><a href="#personal">Personal information</a><a href="#profile-prefs">Profile</a><a href="#notifications">Notifications</a><a href="#privacy">Privacy</a><a href="#appearance">Appearance</a><a href="#account">Account</a></nav>
+    <div>
+      <section class="panel" id="personal">
+        <div class="panel-head"><h2>Personal information</h2></div>
+        <form class="form-grid" id="info-form" novalidate>
+          <div class="field"><label for="name">Full name</label><input class="input" id="name" maxlength="60" autocomplete="name"></div>
+          <div class="field"><label for="email">Email address</label><input class="input" id="email" readonly aria-describedby="email-hint"><p class="hint" id="email-hint">Used to identify this demo profile.</p></div>
+          <div class="field"><label for="country">Country</label><select class="input" id="country"></select></div>
+          <div class="field"><label for="city">City</label><input class="input" id="city" list="city-list" maxlength="50"><datalist id="city-list"></datalist></div>
+          <p class="error full" id="info-error" role="alert"></p>
+          <div class="full"><button class="btn btn-primary" type="submit">Save information</button></div>
+        </form>
+      </section>
+      <section class="panel" id="profile-prefs">
+        <div class="panel-head"><h2>Profile preferences</h2></div>
+        <label class="switch-row"><span>Community conversations on dashboard<small>Show recent board posts on your overview.</small></span><input type="checkbox" role="switch" class="switch" data-pref="communityHighlights"></label>
+        <label class="switch-row"><span>Proverb of the day<small>Show a Yoruba proverb on your dashboard.</small></span><input type="checkbox" role="switch" class="switch" data-pref="dailyProverb"></label>
+      </section>
+      <section class="panel" id="notifications">
+        <div class="panel-head"><h2>Notification preferences</h2></div>
+        <label class="switch-row"><span>Event reminders<small>Show a dashboard reminder for events you saved. No emails are sent in demo mode.</small></span><input type="checkbox" role="switch" class="switch" data-pref="eventReminders"></label>
+      </section>
+      <section class="panel" id="privacy">
+        <div class="panel-head"><h2>Privacy preferences</h2></div>
+        <label class="switch-row"><span>Show me in community discovery<small>Adds your own card to the Explore page.</small></span><input type="checkbox" role="switch" class="switch" data-pref="discoverable"></label>
+        <label class="switch-row"><span>Show my city<small>On your profile, discovery card and new posts.</small></span><input type="checkbox" role="switch" class="switch" data-pref="showCity"></label>
+        <label class="switch-row"><span>Show my profession<small>On your discovery card.</small></span><input type="checkbox" role="switch" class="switch" data-pref="showProfession"></label>
+      </section>
+      <section class="panel" id="appearance">
+        <div class="panel-head"><h2>Appearance</h2></div>
+        <fieldset style="border:0" class="stack"><legend class="legend">Theme</legend><div class="chips" style="margin-top:8px"><label class="chip"><input type="radio" name="theme" value="light"><i class="fa-solid fa-sun" aria-hidden="true"></i> Ivory (light)</label><label class="chip"><input type="radio" name="theme" value="dark"><i class="fa-solid fa-moon" aria-hidden="true"></i> Forest (dark)</label></div></fieldset>
+        <label class="switch-row"><span>Larger text<small>Increase text size across the app.</small></span><input type="checkbox" role="switch" class="switch" data-pref="largeText"></label>
+        <label class="switch-row"><span>Reduce motion<small>Turn off animations and transitions.</small></span><input type="checkbox" role="switch" class="switch" data-pref="reduceMotion"></label>
+      </section>
+      <section class="panel stack" id="account">
+        <h2 style="font-size:1.22rem">Account</h2>
+        <div class="row-wrap"><button type="button" class="btn btn-primary" id="logout"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Log out</button><button type="button" class="btn btn-outline" id="export">Download my data</button><button type="button" class="btn btn-danger" id="delete">Delete demo profile</button></div>
+      </section>
+    </div>
+  </div>
+</div>
+</main>
+</body>
+</html>

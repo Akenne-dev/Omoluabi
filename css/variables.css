@@ -1,0 +1,54 @@
+:root {
+  --emerald: #176B50;
+  --forest: #103F32;
+  --sage: #A8BDA7;
+  --sage-soft: #EEF3EC;
+  --ivory: #FAF9F5;
+  --gold: #C6A66B;
+  --charcoal: #242C29;
+  --grey: #78827D;
+  --white: #FFFFFF;
+
+  /* Semantic tokens. Text tokens are darkened from the palette to pass WCAG AA. */
+  --bg: var(--ivory);
+  --surface: var(--white);
+  --soft: var(--sage-soft);
+  --text: var(--charcoal);
+  --muted: #59645F;
+  --heading: var(--forest);
+  --link: var(--emerald);
+  --gold-text: #7A5E24;
+  --line: #E3E5DD;
+  --field-line: #8C968F;
+  --danger: #A3362A;
+
+  --font-head: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --r-sm: 8px;
+  --r: 14px;
+  --r-lg: 22px;
+  --pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(16, 63, 50, .06), 0 2px 8px rgba(16, 63, 50, .04);
+  --shadow: 0 14px 34px -14px rgba(16, 63, 50, .22);
+  --container: 1200px;
+  --gutter: clamp(18px, 4vw, 40px);
+  --section: clamp(56px, 8vw, 112px);
+  --btn-h: 46px;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0F1815;
+  --surface: #17231F;
+  --soft: #1C2B25;
+  --text: #E6EBE7;
+  --muted: #A7B4AD;
+  --heading: #F1F4EF;
+  --link: #7FCDAC;
+  --gold-text: #D8BC85;
+  --line: #2B3B34;
+  --field-line: #63766D;
+  --danger: #F29B90;
+  --shadow: 0 14px 34px -14px rgba(0, 0, 0, .6);
+}
+:root[data-text="large"] { font-size: 112.5%; }

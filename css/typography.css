@@ -1,0 +1,19 @@
+body { font-family: var(--font-body); color: var(--text); background: var(--bg); font-size: 1rem; }
+h1, h2, h3 { font-family: var(--font-head); color: var(--heading); font-weight: 600; line-height: 1.18; letter-spacing: -.005em; }
+h1 { font-size: clamp(2rem, 4.4vw, 3.5rem); }
+h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: .98rem; font-weight: 600; color: var(--heading); line-height: 1.4; }
+em.accent { font-style: italic; color: var(--link); }
+.eyebrow { font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-text); display: flex; align-items: center; gap: 10px; }
+.eyebrow::before { content: ""; width: 26px; height: 1px; background: var(--gold); }
+.lead { font-size: clamp(1.02rem, 1.4vw, 1.16rem); color: var(--muted); max-width: 58ch; }
+.muted { color: var(--muted); }
+.small { font-size: .86rem; }
+.yo { font-family: var(--font-head); font-style: italic; }
+.text-link { color: var(--link); font-weight: 600; font-size: .92rem; display: inline-flex; align-items: center; gap: 8px; min-height: 32px; }
+.text-link i { font-size: .75em; transition: transform .2s; }
+.text-link:hover i { transform: translateX(4px); }
+.prose p + p { margin-top: 1em; }
+.prose h4 { margin: 1.2em 0 .35em; }
+h1, h2, h3, .stat b, .overview b, .date-block b, .step b { font-variant-numeric: lining-nums; font-feature-settings: "lnum"; }

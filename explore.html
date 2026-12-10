@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Explore Community | OMOLUABI</title>
+  <meta name="description" content="Discover Nigerians by country, city, profession and interest. Demonstration profiles.">
+  <meta name="theme-color" content="#103F32">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omoluabi">
+  <meta property="og:title" content="Explore Community | OMOLUABI">
+  <meta property="og:description" content="Discover Nigerians by country, city, profession and interest. Demonstration profiles.">
+  <meta property="og:image" content="assets/images/women-gathering.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/public.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/explore.js"></script>
+</head>
+<body data-shell="auto">
+<noscript><p class="notice" style="margin:16px">Omoluabi needs JavaScript for navigation and interactive features. Please enable it and reload.</p></noscript>
+<main>
+<section class="page-hero"><div class="container">
+  <div class="stack"><p class="eyebrow">Community discovery</p><h1>Find your people.</h1><p class="lead">Search by city, profession or shared interests, and start a connection.</p></div>
+  <img src="assets/images/women-gathering.jpg" alt="Five women standing together and smiling" fetchpriority="high" decoding="async">
+</div></section>
+<section class="page-body"><div class="container">
+  <p class="notice" style="margin-bottom:20px"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span>All profiles here are fictional demonstration profiles, not registered members.</span></p>
+  <form id="filters" class="filters" role="search">
+    <div class="input-group"><label class="sr-only" for="q">Search members</label><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input class="input" id="q" name="q" type="search" placeholder="Search by name, city or interest" autocomplete="off"></div>
+    <div><label class="sr-only" for="country">Country</label><select class="input" id="country" name="country"></select></div>
+    <div><label class="sr-only" for="city">City</label><select class="input" id="city" name="city"></select></div>
+    <div><label class="sr-only" for="profession">Profession</label><select class="input" id="profession" name="profession"></select></div>
+  </form>
+  <div class="chips scroll" id="interest-chips" role="group" aria-label="Filter by interest"></div>
+  <div class="results-line"><span id="count" role="status"></span><button type="button" class="linklike" id="reset">Reset filters</button></div>
+  <h2 class="sr-only">Members</h2>
+  <div class="grid grid-3" id="results"></div>
+</div></section>
+</main>
+</body>
+</html>
